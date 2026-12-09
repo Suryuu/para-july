@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Para July · 1 de octubre 🌷</title>
+  <meta name="description" content="Una cartita ilustrada en acuarela para July, hecha con mucho cariño. 🌷">
+  <meta name="theme-color" content="#FAF6F0">
+  <meta name="color-scheme" content="light">
+
+  <!-- Vista previa al compartir (WhatsApp, Telegram…): WhatsApp necesita
+       direcciones completas, por eso la imagen usa la URL pública del sitio. -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://suryuu.github.io/para-july/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Para July">
+  <meta property="og:title" content="Para July · 1 de octubre 🌷">
+  <meta property="og:description" content="Una cartita ilustrada en acuarela, hecha con mucho cariño.">
+  <meta property="og:image" content="https://suryuu.github.io/para-july/assets/og-july.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Un sobre crema con un sello de cera rosa y un tulipán, junto a las palabras Para July, 1 de octubre.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Para July · 1 de octubre 🌷">
+  <meta name="twitter:description" content="Una cartita ilustrada en acuarela, hecha con mucho cariño.">
+  <meta name="twitter:image" content="https://suryuu.github.io/para-july/assets/og-july.jpg">
+
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icono-tulipan.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap"></noscript>
+
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/scenes.css">
+  <link rel="stylesheet" href="./css/interactions.css">
+
+  <script>
+    /* Arranque seguro: el sobre solo aparece si el navegador entiende módulos.
+       Si el JavaScript no llega a tiempo, la carta se muestra completa igualmente. */
+    (function (d, w) {
+      var h = d.documentElement;
+      h.classList.remove('no-js');
+      if (!('noModule' in d.createElement('script'))) { h.classList.add('js-fallback'); return; }
+      h.classList.add('js', 'is-locked');
+      w.__julyGiveUp = function () {
+        if (w.__julyReady) return;
+        h.classList.remove('js', 'is-locked');
+        h.classList.add('js-fallback');
+      };
+      w.__julyFallback = setTimeout(w.__julyGiveUp, 10000);
+    })(document, window);
+  </script>
+  <script type="module" src="./js/main.js" onerror="window.__julyGiveUp &amp;&amp; window.__julyGiveUp()"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#carta">Ir directo a la carta</a>
+
+  <!-- ═══════════ Dibujos reutilizables (SVG hecho a mano) ═══════════ -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-sound-on" viewBox="0 0 24 24">
+        <path d="M4.5 9.6h2.9l4.1-3.4c.4-.3.9 0 .9.5v10.6c0 .5-.5.8-.9.5l-4.1-3.4H4.5a1 1 0 0 1-1-1V10.6a1 1 0 0 1 1-1Z" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M15.4 9.4c1.2 1.5 1.2 3.7 0 5.2M17.9 7.2c2.4 2.8 2.4 6.8 0 9.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-sound-off" viewBox="0 0 24 24">
+        <path d="M4.5 9.6h2.9l4.1-3.4c.4-.3.9 0 .9.5v10.6c0 .5-.5.8-.9.5l-4.1-3.4H4.5a1 1 0 0 1-1-1V10.6a1 1 0 0 1 1-1Z" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M15.8 9.8l4.4 4.4M20.2 9.8l-4.4 4.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-note" viewBox="0 0 24 24">
+        <path d="M9.5 17.2V6.6l9-2v10.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="7" cy="17.4" rx="2.6" ry="2.1" fill="currentColor" fill-opacity=".2" stroke="currentColor" stroke-width="1.4"/>
+        <ellipse cx="16" cy="15" rx="2.6" ry="2.1" fill="currentColor" fill-opacity=".2" stroke="currentColor" stroke-width="1.4"/>
+      </symbol>
+      <symbol id="i-sprig" viewBox="0 0 72 22">
+        <path d="M3 15c14-1 26-4 40-4 9 0 17 1 26 3" fill="none" stroke="#9BB89E" stroke-width="1.3" stroke-linecap="round"/>
+        <path d="M14 13.6c1-4 4.6-7 9.4-7.2-1.4 4.4-5 7-9.4 7.2Z" fill="#9BB89E" fill-opacity=".75"/>
+        <path d="M27 12c2.6 2.6 6.6 3.6 10.4 2.4-2.8-2.8-6.6-3.6-10.4-2.4Z" fill="#9BB89E" fill-opacity=".6"/>
+        <path d="M38 11c.6-4.4 3.6-7.6 8.2-8.6-.8 4.4-3.8 7.6-8.2 8.6Z" fill="#9BB89E" fill-opacity=".7"/>
+        <path d="M58 13.2c-1.6-3.2-1.2-6.8 1.2-9.2l2 2.6 2.2-2.2c1.8 2.6 1.6 6.2-.6 8.8-1.6 1.2-3.4 1.2-4.8 0Z" fill="#F2A7B5" stroke="#C97A8E" stroke-width=".9" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-tulip" viewBox="0 0 24 32">
+        <path d="M12 30.5c0-5 .3-9.5 0-14" fill="none" stroke="#7E9F82" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M11.8 27c-4.6-.2-7.8-2.8-8.6-6.8 4.4.2 7.6 2.8 8.6 6.8Z" fill="#9BB89E"/>
+        <path d="M12.2 24.4c4-.4 6.8-2.8 7.6-6.4-4 .4-6.8 2.8-7.6 6.4Z" fill="#9BB89E" fill-opacity=".8"/>
+        <path d="M5.4 4.6c.2 6.6 2 11.6 6.6 12 4.6-.4 6.4-5.4 6.6-12-2.2 1.4-3.6 2.8-4.4 4.6L12 2.6 9.8 9.2C9 7.4 7.6 6 5.4 4.6Z" fill="#F2A7B5" stroke="#C97A8E" stroke-width="1.1" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-postcard" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2.2" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M6 15.5c2.2-2.4 4.2-2.6 6.4-.6M14.5 9h3.5M14.5 12h3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="8.6" cy="9.6" r="1.6" fill="currentColor" fill-opacity=".35"/>
+      </symbol>
+      <symbol id="i-envelope" viewBox="0 0 24 24">
+        <rect x="3" y="6" width="18" height="13" rx="2" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M3.6 7.2 12 13.4l8.4-6.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="paper-vignette" aria-hidden="true"></div>
+  <canvas class="layer layer--sky js-only" id="sky-canvas" aria-hidden="true"></canvas>
+  <canvas class="layer layer--ambient js-only" id="ambient-canvas" aria-hidden="true"></canvas>
+  <canvas class="layer layer--fx js-only" id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Tallo botánico de progreso: crece con la lectura y florece en cada capítulo. -->
+  <div class="stem js-only" id="stem" aria-hidden="true">
+    <svg class="stem__svg" xmlns="http://www.w3.org/2000/svg">
+      <path class="stem__guide"/>
+      <path class="stem__grow"/>
+      <g class="stem__leaves"></g>
+      <g class="stem__buds"></g>
+    </svg>
+  </div>
+
+  <!-- Controles discretos de sonido (siempre al alcance). -->
+  <div class="controls js-only" role="group" aria-label="Sonido">
+    <button class="music-pill" id="music-pill" type="button" aria-pressed="false" hidden>
+      <span class="music-pill__waves" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="music-pill__label">Música</span>
+    </button>
+    <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Sonido activado. Toca para silenciar." title="Silenciar sonido">
+      <svg class="sound-toggle__on" aria-hidden="true"><use href="#i-sound-on"/></svg>
+      <svg class="sound-toggle__off" aria-hidden="true"><use href="#i-sound-off"/></svg>
+    </button>
+  </div>
+
+  <!-- ═══════════ ACTO 1 · El sobre de algodón y el sello de cera ═══════════ -->
+  <section class="envelope-scene js-only" id="sobre" aria-label="Sobre cerrado para July">
+    <p class="envelope-scene__caption">
+      <svg class="caption-sprig" aria-hidden="true"><use href="#i-sprig"/></svg>
+      <span>Para July <span class="caption-dot" aria-hidden="true">·</span> 1 de octubre</span>
+      <svg class="caption-sprig caption-sprig--flip" aria-hidden="true"><use href="#i-sprig"/></svg>
+    </p>
+
+    <div class="envelope-stage">
+      <div class="envelope" id="envelope">
+        <div class="envelope__shadow" aria-hidden="true"></div>
+
+        <!-- Interior del sobre con forro de tulipanes -->
+        <svg class="envelope__back" viewBox="0 0 300 200" aria-hidden="true">
+          <defs>
+            <pattern id="liner-back" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
+              <rect width="24" height="24" fill="#FBE6EA"/>
+              <path d="M12 7.2c-2 1.6-2.2 4.2-.1 5.6 2.1-1.4 1.9-4 .1-5.6Z" fill="#F2A7B5" fill-opacity=".75"/>
+              <path d="M12 12.8v3.6" stroke="#9BB89E" stroke-width=".9" stroke-linecap="round"/>
+              <circle cx="1.5" cy="1.5" r="1" fill="#F7E09B"/>
+            </pattern>
+            <linearGradient id="inner-shade" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7a5a48" stop-opacity=".18"/>
+              <stop offset=".55" stop-color="#7a5a48" stop-opacity=".04"/>
+              <stop offset="1" stop-color="#7a5a48" stop-opacity=".1"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="200" rx="7" fill="url(#liner-back)"/>
+          <rect width="300" height="200" rx="7" fill="url(#inner-shade)"/>
+        </svg>
+
+        <!-- La hoja de la carta, guardada dentro -->
+        <div class="envelope__sheet" aria-hidden="true">
+          <span class="sheet__hello">Julyyy</span>
+          <svg class="sheet__tulip"><use href="#i-tulip"/></svg>
+          <span class="sheet__line"></span>
+          <span class="sheet__line"></span>
+          <span class="sheet__line sheet__line--short"></span>
+        </div>
+
+        <!-- Bolsillo frontal: solapas laterales e inferior -->
+        <svg class="envelope__pocket" viewBox="0 0 300 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="pk-left" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#F3E8D9"/>
+              <stop offset="1" stop-color="#FAF3E9"/>
+            </linearGradient>
+            <linearGradient id="pk-right" x1="1" y1="0" x2="0" y2="0">
+              <stop offset="0" stop-color="#F1E5D5"/>
+              <stop offset="1" stop-color="#F9F1E6"/>
+            </linearGradient>
+            <linearGradient id="pk-bottom" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#F5ECDF"/>
+              <stop offset="1" stop-color="#FEF9F1"/>
+            </linearGradient>
+          </defs>
+          <path d="M0 7Q0 0 6 3L143 103Q151 110 143 117L6 197Q0 200 0 193Z" fill="url(#pk-left)"/>
+          <path d="M300 7Q300 0 294 3L157 103Q149 110 157 117L294 197Q300 200 300 193Z" fill="url(#pk-right)"/>
+          <path d="M5 201L136 109Q150 99 164 109L295 201" fill="none" stroke="#8a6a50" stroke-opacity=".1" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0 193Q0 200 7 200L293 200Q300 200 300 193L165 107Q150 97 135 107Z" fill="url(#pk-bottom)"/>
+          <path d="M3 196L135 107Q150 97 165 107L297 196" fill="none" stroke="#DCCBB5" stroke-width=".9" stroke-linejoin="round"/>
+          <path d="M8 6L141 103M292 6L159 103" fill="none" stroke="#E4D5C1" stroke-width=".8"/>
+          <path d="M14 192L134 112" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width=".8"/>
+        </svg>
+
+        <p class="envelope__address" aria-hidden="true">
+          <span>para July</span>
+          <svg class="envelope__address-tulip"><use href="#i-tulip"/></svg>
+        </p>
+
+        <!-- Solapa superior: se abre con física de resorte -->
+        <div class="envelope__flap" id="envelope-flap">
+          <svg class="flap__face flap__face--outer" viewBox="0 0 300 124" aria-hidden="true">
+            <defs>
+              <linearGradient id="fl-out" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#F6EDE0"/>
+                <stop offset="1" stop-color="#FCF7EF"/>
+              </linearGradient>
+            </defs>
+            <path d="M0 0H300L163 115Q150 125 137 115Z" fill="url(#fl-out)" stroke="#DFCFBA" stroke-width=".8" stroke-linejoin="round"/>
+            <path d="M5 2L138 112" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1"/>
+            <!-- ramita prensada bajo el sello -->
+            <g class="flap__sprig" opacity=".92">
+              <path d="M150 100c-12-10-22-18-38-22" fill="none" stroke="#86A589" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M128 83c-4-6-3-12 2-16 2 6 1 12-2 16Z" fill="#9BB89E"/>
+              <path d="M119 80c-6-1-10-5-11-11 6 1 10 5 11 11Z" fill="#9BB89E" fill-opacity=".85"/>
+              <path d="M150 100c14-9 24-14 40-16" fill="none" stroke="#86A589" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M174 86c5-5 11-6 16-3-5 4-11 5-16 3Z" fill="#9BB89E" fill-opacity=".85"/>
+              <g transform="translate(192 82)">
+                <circle r="2.3" fill="#F7E09B"/>
+                <g fill="#FFFDF9" stroke="#D8C7B3" stroke-width=".5">
+                  <ellipse cy="-4.6" rx="1.9" ry="2.8"/>
+                  <ellipse cy="4.6" rx="1.9" ry="2.8"/>
+                  <ellipse cx="-4.6" rx="2.8" ry="1.9"/>
+                  <ellipse cx="4.6" rx="2.8" ry="1.9"/>
+                </g>
+                <circle r="2.2" fill="#F7E09B" stroke="#E2BE5E" stroke-width=".5"/>
+              </g>
+            </g>
+          </svg>
+          <svg class="flap__face flap__face--inner" viewBox="0 0 300 124" aria-hidden="true">
+            <defs>
+              <pattern id="liner-flap" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
+                <rect width="24" height="24" fill="#FBE6EA"/>
+                <path d="M12 7.2c-2 1.6-2.2 4.2-.1 5.6 2.1-1.4 1.9-4 .1-5.6Z" fill="#F2A7B5" fill-opacity=".75"/>
+                <path d="M12 12.8v3.6" stroke="#9BB89E" stroke-width=".9" stroke-linecap="round"/>
+                <circle cx="1.5" cy="1.5" r="1" fill="#F7E09B"/>
+              </pattern>
+            </defs>
+            <path d="M0 124H300L163 9Q150 -1 137 9Z" fill="url(#liner-flap)" stroke="#E8CCD2" stroke-width="1" stroke-linejoin="round"/>
+          </svg>
+
+          <!-- Sello de cera rosa con un tulipán en relieve -->
+          <button class="seal" id="seal" type="button" aria-label="Abrir la carta (toca el sello de cera)">
+            <span class="seal__halo" aria-hidden="true"></span>
+            <svg class="seal__wax" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <radialGradient id="wax" cx="38%" cy="32%" r="72%">
+                  <stop offset="0" stop-color="#FBD3DC"/>
+                  <stop offset=".42" stop-color="#F0A6B7"/>
+                  <stop offset=".8" stop-color="#DE8AA0"/>
+                  <stop offset="1" stop-color="#C9728A"/>
+                </radialGradient>
+                <radialGradient id="wax-pool" cx="50%" cy="50%" r="50%">
+                  <stop offset=".72" stop-color="#E996AA" stop-opacity="0"/>
+                  <stop offset="1" stop-color="#B9637C" stop-opacity=".35"/>
+                </radialGradient>
+                <linearGradient id="wax-glint" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+                  <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+                  <stop offset=".65" stop-color="#fff" stop-opacity="0"/>
+                </linearGradient>
+                <clipPath id="wax-clip">
+                  <path d="M50 4.5c8.6-.6 13.4 5.6 21 6.6 8.8 1.2 12.6 8.8 17.6 15 5.4 6.8 4 14.6 6.8 22 3 8.2-2 14.6-4.4 22.2-2.6 8.6-9.8 11.6-15.8 17.2-6.8 6.4-14.6 5.6-22.6 7.4-8.8 2-14.6-3.4-22-6.2-8.6-3.2-11.6-10.6-16.6-17C9 66 9.6 58.6 6.4 51 3 42.8 8.6 36.6 11.2 29.4 14.4 20.8 21.8 18 28 12.4 34.8 6.2 42 5 50 4.5Z"/>
+                </clipPath>
+              </defs>
+              <path d="M50 4.5c8.6-.6 13.4 5.6 21 6.6 8.8 1.2 12.6 8.8 17.6 15 5.4 6.8 4 14.6 6.8 22 3 8.2-2 14.6-4.4 22.2-2.6 8.6-9.8 11.6-15.8 17.2-6.8 6.4-14.6 5.6-22.6 7.4-8.8 2-14.6-3.4-22-6.2-8.6-3.2-11.6-10.6-16.6-17C9 66 9.6 58.6 6.4 51 3 42.8 8.6 36.6 11.2 29.4 14.4 20.8 21.8 18 28 12.4 34.8 6.2 42 5 50 4.5Z" fill="url(#wax)"/>
+              <path d="M50 4.5c8.6-.6 13.4 5.6 21 6.6 8.8 1.2 12.6 8.8 17.6 15 5.4 6.8 4 14.6 6.8 22 3 8.2-2 14.6-4.4 22.2-2.6 8.6-9.8 11.6-15.8 17.2-6.8 6.4-14.6 5.6-22.6 7.4-8.8 2-14.6-3.4-22-6.2-8.6-3.2-11.6-10.6-16.6-17C9 66 9.6 58.6 6.4 51 3 42.8 8.6 36.6 11.2 29.4 14.4 20.8 21.8 18 28 12.4 34.8 6.2 42 5 50 4.5Z" fill="url(#wax-pool)"/>
+              <!-- anillo estampado -->
+              <circle cx="50.8" cy="51.2" r="31" fill="none" stroke="#B5607A" stroke-opacity=".5" stroke-width="2.4"/>
+              <circle cx="49.4" cy="49.6" r="31" fill="none" stroke="#FFE7EC" stroke-opacity=".7" stroke-width="1.4"/>
+              <circle cx="50" cy="50.4" r="31" fill="none" stroke="#E08FA4" stroke-width="1.6"/>
+              <circle cx="50" cy="50.4" r="25" fill="#E897AB" fill-opacity=".35"/>
+              <!-- tulipán en relieve: sombra, luz y cuerpo -->
+              <g transform="translate(1 1.2)" fill="#A8506C" fill-opacity=".45" stroke="#A8506C" stroke-opacity=".45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M50 66V51.5" fill="none"/>
+                <path d="M49.6 62c-4.4-.2-7.4-2.6-8.4-6.4 4.2.2 7.4 2.6 8.4 6.4Z" stroke="none"/>
+                <path d="M50.4 59c4-.4 6.8-2.8 7.6-6.4-4 .4-6.8 2.8-7.6 6.4Z" stroke="none"/>
+                <path d="M41.2 31.4c.4 9.6 3 16.4 8.8 17 5.8-.6 8.4-7.4 8.8-17-2.8 1.8-4.6 3.6-5.6 6L50 28.2l-3.2 9.2c-1-2.4-2.8-4.2-5.6-6Z" stroke="none"/>
+              </g>
+              <g transform="translate(-.8 -.9)" fill="#FFE9EE" fill-opacity=".75" stroke="#FFE9EE" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M50 66V51.5" fill="none"/>
+                <path d="M49.6 62c-4.4-.2-7.4-2.6-8.4-6.4 4.2.2 7.4 2.6 8.4 6.4Z" stroke="none"/>
+                <path d="M41.2 31.4c.4 9.6 3 16.4 8.8 17 5.8-.6 8.4-7.4 8.8-17-2.8 1.8-4.6 3.6-5.6 6L50 28.2l-3.2 9.2c-1-2.4-2.8-4.2-5.6-6Z" stroke="none"/>
+              </g>
+              <g fill="#EC9DB0" stroke="#EC9DB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M50 66V51.5" fill="none"/>
+                <path d="M49.6 62c-4.4-.2-7.4-2.6-8.4-6.4 4.2.2 7.4 2.6 8.4 6.4Z" stroke="none"/>
+                <path d="M50.4 59c4-.4 6.8-2.8 7.6-6.4-4 .4-6.8 2.8-7.6 6.4Z" stroke="none"/>
+                <path d="M41.2 31.4c.4 9.6 3 16.4 8.8 17 5.8-.6 8.4-7.4 8.8-17-2.8 1.8-4.6 3.6-5.6 6L50 28.2l-3.2 9.2c-1-2.4-2.8-4.2-5.6-6Z" stroke="none"/>
+              </g>
+              <ellipse cx="34" cy="24" rx="10" ry="5.5" transform="rotate(-28 34 24)" fill="#fff" fill-opacity=".42"/>
+              <g clip-path="url(#wax-clip)">
+                <rect class="seal__glint" x="-60" y="0" width="60" height="100" fill="url(#wax-glint)"/>
+              </g>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <p class="envelope-scene__hint"><span class="hint-dot" aria-hidden="true"></span>Toca el sello para abrir</p>
+  </section>
+
+  <!-- ═══════════ La carta ═══════════ -->
+  <main class="page" id="pagina">
+    <article class="letter" id="carta" aria-label="Carta de Robert para July">
+
+      <!-- Portada viva: viñeta-diorama de la ilustración + saludo -->
+      <header class="hero" id="inicio">
+        <p class="hero__date eyebrow" data-hero="1">
+          <svg class="hero__sprig" aria-hidden="true"><use href="#i-sprig"/></svg>
+          <span>1 de octubre</span>
+          <svg class="hero__sprig hero__sprig--flip" aria-hidden="true"><use href="#i-sprig"/></svg>
+        </p>
+
+        <figure class="diorama" id="diorama" data-hero="2">
+          <div class="diorama__layer diorama__wash" data-depth="0.25" aria-hidden="true"></div>
+          <div class="diorama__layer diorama__art" data-depth="0.6">
+            <img class="diorama__img" src="./imagenes/july-personajes.png" width="1536" height="1024"
+                 alt="Ilustración en acuarela de Cinnamoroll, Hello Kitty y My Melody abrazando un ramo de tulipanes rosas y blancos."
+                 decoding="async" fetchpriority="low">
+          </div>
+          <svg class="diorama__layer diorama__frame" data-depth="1" viewBox="0 0 600 400" aria-hidden="true">
+            <!-- arco de lápiz -->
+            <path class="draw" pathLength="1" d="M118 382C60 350 30 290 34 222 38 140 98 70 190 42c74-22 158-20 228 6 92 34 146 104 148 182 2 66-30 118-82 152" fill="none" stroke="#736055" stroke-opacity=".28" stroke-width="1.3" stroke-linecap="round"/>
+            <!-- ramillete izquierdo -->
+            <g class="frame-left">
+              <path d="M58 404C52 370 44 344 30 318" fill="none" stroke="#7E9F82" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M54 402C40 378 26 360 8 346c20 0 38 18 46 56Z" fill="#9BB89E" fill-opacity=".88"/>
+              <path d="M60 402c4-30 16-52 38-70-2 28-14 52-38 70Z" fill="#9BB89E" fill-opacity=".72"/>
+              <path d="M17 318c-1-14 3-26 9-32l4 12 6-14 6 14 5-11c5 8 6 20 3 31-5 10-28 10-33 0Z" fill="#F2A7B5" stroke="#C97A8E" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M24 314c2-8 6-13 11-16" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.4" stroke-linecap="round"/>
+              <g transform="translate(104 372)">
+                <g fill="#FFFDF9" stroke="#CDBBA7" stroke-width=".8">
+                  <ellipse cy="-7" rx="3" ry="5"/><ellipse cy="7" rx="3" ry="5"/>
+                  <ellipse cx="-7" rx="5" ry="3"/><ellipse cx="7" rx="5" ry="3"/>
+                  <ellipse cx="-5" cy="-5" rx="3" ry="4.6" transform="rotate(-45 -5 -5)"/>
+                  <ellipse cx="5" cy="5" rx="3" ry="4.6" transform="rotate(-45 5 5)"/>
+                  <ellipse cx="5" cy="-5" rx="3" ry="4.6" transform="rotate(45 5 -5)"/>
+                  <ellipse cx="-5" cy="5" rx="3" ry="4.6" transform="rotate(45 -5 5)"/>
+                </g>
+                <circle r="3.6" fill="#F7E09B" stroke="#E2BE5E" stroke-width=".8"/>
+              </g>
+              <circle cx="84" cy="352" r="2.2" fill="#F7E09B"/>
+              <circle cx="126" cy="390" r="1.8" fill="#F2A7B5"/>
+            </g>
+            <!-- ramillete derecho -->
+            <g class="frame-right">
+              <path d="M548 404c4-30 10-56 24-80" fill="none" stroke="#7E9F82" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M552 402c12-24 26-40 44-52-2 24-18 42-44 52Z" fill="#9BB89E" fill-opacity=".85"/>
+              <path d="M546 402c-8-26-22-44-42-56 2 24 16 44 42 56Z" fill="#9BB89E" fill-opacity=".7"/>
+              <path d="M556 326c-2-15 2-28 9-35l5 13 6-15 6 15 6-12c6 9 7 22 3 34-6 11-30 11-35 0Z" fill="#F7E09B" stroke="#D4AE55" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M563 322c2-8 6-14 12-17" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M520 380c-6-10-6-22 0-30l4 7 5-8c5 8 5 20-1 30-3 3-6 3-8 1Z" fill="#F9CBB8" stroke="#D99A82" stroke-width="1.1" stroke-linejoin="round"/>
+              <path d="M524 380c0 10-1 18-3 24" fill="none" stroke="#7E9F82" stroke-width="1.6" stroke-linecap="round"/>
+              <g transform="translate(486 386)">
+                <g fill="#FFFDF9" stroke="#CDBBA7" stroke-width=".8">
+                  <ellipse cy="-6" rx="2.6" ry="4.2"/><ellipse cy="6" rx="2.6" ry="4.2"/>
+                  <ellipse cx="-6" rx="4.2" ry="2.6"/><ellipse cx="6" rx="4.2" ry="2.6"/>
+                  <ellipse cx="-4.3" cy="-4.3" rx="2.6" ry="4" transform="rotate(-45 -4.3 -4.3)"/>
+                  <ellipse cx="4.3" cy="4.3" rx="2.6" ry="4" transform="rotate(-45 4.3 4.3)"/>
+                  <ellipse cx="4.3" cy="-4.3" rx="2.6" ry="4" transform="rotate(45 4.3 -4.3)"/>
+                  <ellipse cx="-4.3" cy="4.3" rx="2.6" ry="4" transform="rotate(45 -4.3 4.3)"/>
+                </g>
+                <circle r="3" fill="#F7E09B" stroke="#E2BE5E" stroke-width=".8"/>
+              </g>
+              <circle cx="504" cy="360" r="2" fill="#BDDDF2"/>
+            </g>
+            <!-- destellos y mariposa -->
+            <g class="frame-sparkles" fill="#F7E09B">
+              <path d="M530 58c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/>
+              <path d="M560 92c.6 4 2.4 5.8 6.4 6.4-4 .6-5.8 2.4-6.4 6.4-.6-4-2.4-5.8-6.4-6.4 4-.6 5.8-2.4 6.4-6.4Z" fill="#F9CBB8"/>
+              <path d="M62 96c.6 4 2.4 5.8 6.4 6.4-4 .6-5.8 2.4-6.4 6.4-.6-4-2.4-5.8-6.4-6.4 4-.6 5.8-2.4 6.4-6.4Z" fill="#BDDDF2"/>
+            </g>
+            <g class="butterfly" transform="translate(84 62)">
+              <g class="butterfly__wings">
+                <path d="M0 0C-8-12-20-12-20-2-20 6-8 8 0 0Z" fill="#BDDDF2" fill-opacity=".9" stroke="#7FAFD1" stroke-width=".8"/>
+                <path d="M0 0C8-12 20-12 20-2 20 6 8 8 0 0Z" fill="#BDDDF2" fill-opacity=".9" stroke="#7FAFD1" stroke-width=".8"/>
+                <path d="M0 1C-6 4-12 10-8 13-4 15-1 8 0 1Z" fill="#F2A7B5" fill-opacity=".8"/>
+                <path d="M0 1C6 4 12 10 8 13 4 15 1 8 0 1Z" fill="#F2A7B5" fill-opacity=".8"/>
+              </g>
+              <path d="M0-4v10" stroke="#736055" stroke-width="1.4" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </figure>
+
+        <h1 class="hero__title" id="hero-title" tabindex="-1" data-l data-hero="3">Julyyy <span class="emoji emoji--tulip">🌷</span></h1>
+        <p class="hero__greeting" data-l data-hero="4">Feliz cumpleañosss <span class="emoji emoji--heart">🤍</span></p>
+
+        <a class="scroll-cue" href="#cap-1" data-hero="5">
+          <span>desliza con calma</span>
+          <svg viewBox="0 0 24 36" aria-hidden="true"><path d="M12 3c-1 8 1 16 0 26M5 22c3 3 5 6 7 9 2-3 4-6 7-9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </header>
+
+      <!-- ═══════════ Capítulo I ═══════════ -->
+      <section class="chapter column" id="cap-1" data-chapter="1" aria-labelledby="cap-1-t">
+        <div class="chapter__mark" aria-hidden="true">
+          <svg class="chapter__sprig"><use href="#i-sprig"/></svg>
+          <span class="chapter__numeral">I</span>
+          <svg class="chapter__sprig chapter__sprig--flip"><use href="#i-sprig"/></svg>
+        </div>
+        <h2 class="sr-only" id="cap-1-t">Capítulo 1</h2>
+
+        <p class="dropcap reveal" data-l>Hoy quería dejarte unas palabras porque, entre tantas cosas que uno puede regalar en un cumpleaños, también me parece bonito recordarle a alguien un poquito de lo que uno ve en esa persona.</p>
+        <p class="reveal" data-l>Ha pasado otro año de tu vida. Seguramente estuvo lleno de momentos muy distintos entre sí: cosas que disfrutaste, otras que te costaron, personas, aprendizajes, cambios, días que recordarás bastante y otros que quizá ya olvidaste.</p>
+        <p class="l-feature reveal" data-l>Pero todos ellos te trajeron hasta aquí.</p>
+        <p class="reveal" data-l>Y espero que, cuando pienses en este último año, no mires solamente aquello que todavía te falta. También reconoce todo lo que has aprendido, las veces que seguiste intentando y todas esas pequeñas formas en las que has ido creciendo aunque quizá no siempre las notes.</p>
+      </section>
+
+      <div class="separator column" aria-hidden="true">
+        <svg class="separator__art" viewBox="0 0 320 70">
+          <path class="draw" pathLength="1" d="M20 44c40-6 80-8 116-4" fill="none" stroke="#86A589" stroke-width="1.5" stroke-linecap="round"/>
+          <path class="draw" pathLength="1" d="M184 40c38-4 78-2 116 4" fill="none" stroke="#86A589" stroke-width="1.5" stroke-linecap="round"/>
+          <path class="draw" pathLength="1" d="M160 66c0-10 1-20 0-30" fill="none" stroke="#7E9F82" stroke-width="1.6" stroke-linecap="round"/>
+          <g class="bloom">
+            <path d="M80 40c2-8 9-13 17-13-3 8-9 12-17 13Z" fill="#9BB89E" fill-opacity=".8"/>
+            <path d="M108 41c5 5 12 7 18 5-4-5-11-7-18-5Z" fill="#9BB89E" fill-opacity=".65"/>
+            <path d="M212 40c-2-8-9-13-17-13 3 8 9 12 17 13Z" fill="#9BB89E" fill-opacity=".8"/>
+            <path d="M240 41c5 5 12 7 18 5-4-5-11-7-18-5Z" fill="#9BB89E" fill-opacity=".65"/>
+            <path d="M159 62c-6-1-10-4-12-9 6 0 10 4 12 9Z" fill="#9BB89E"/>
+            <path d="M148 36c0-11 3-19 7-23l3 9 3-10 3 10 3-9c4 4 7 12 7 23-4 7-22 7-26 0Z" fill="#F2A7B5" stroke="#C97A8E" stroke-width="1.1" stroke-linejoin="round"/>
+            <circle cx="40" cy="42" r="2" fill="#F7E09B"/>
+            <circle cx="282" cy="42" r="2" fill="#F9CBB8"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- ═══════════ Capítulo II ═══════════ -->
+      <section class="chapter column" id="cap-2" data-chapter="2" aria-labelledby="cap-2-t">
+        <div class="chapter__mark" aria-hidden="true">
+          <svg class="chapter__sprig"><use href="#i-sprig"/></svg>
+          <span class="chapter__numeral">II</span>
+          <svg class="chapter__sprig chapter__sprig--flip"><use href="#i-sprig"/></svg>
+        </div>
+        <h2 class="sr-only" id="cap-2-t">Capítulo 2</h2>
+
+        <p class="dropcap reveal" data-l>Hay muchas cosas de ti que me parecen bonitas, July. La forma en la que puedes llegar a querer a las personas, cómo intentas estar para quienes son importantes para ti, tus ocurrencias, las cosas que te emocionan y esa sensibilidad que tienes para notar lo que otros sienten.</p>
+
+        <figure class="character character--right js-only" data-character="hellokitty" hidden>
+          <button class="character__btn" type="button" aria-label="Saludar a Hello Kitty">
+            <span class="character__pop"><span class="character__float"><span class="character__art"></span></span></span>
+            <span class="character__shadow" aria-hidden="true"></span>
+          </button>
+        </figure>
+
+        <p class="reveal" data-l>Pero entre todo eso, espero que este nuevo año también te recuerde algo importante: <span class="wash wash--tulip">que tú también mereces recibir parte de todo ese cariño que das.</span></p>
+        <p class="reveal" data-l>Que puedas cuidar tu corazón con la misma ternura con la que muchas veces intentas cuidar el de los demás.</p>
+        <p class="reveal" data-l>Que puedas reconocerte, escucharte y tratarte con más cariño en esos momentos en los que quizá te cueste hacerlo.</p>
+      </section>
+
+      <div class="separator column" aria-hidden="true">
+        <svg class="separator__art" viewBox="0 0 320 70">
+          <path class="draw" pathLength="1" d="M40 50c30-18 64-22 96-12 16 5 32 6 48 0 32-12 68-8 96 12" fill="none" stroke="#86A589" stroke-width="1.5" stroke-linecap="round"/>
+          <path class="draw" pathLength="1" d="M104 38c0-8 0-14-2-20M160 40c0-10 0-18 0-26M216 38c0-8 0-14 2-20" fill="none" stroke="#7E9F82" stroke-width="1.3" stroke-linecap="round"/>
+          <g class="bloom">
+            <g transform="translate(102 16)"><g fill="#FFFDF9" stroke="#CDBBA7" stroke-width=".7"><ellipse cy="-5" rx="2.4" ry="3.8"/><ellipse cy="5" rx="2.4" ry="3.8"/><ellipse cx="-5" rx="3.8" ry="2.4"/><ellipse cx="5" rx="3.8" ry="2.4"/></g><circle r="2.6" fill="#F7E09B"/></g>
+            <g transform="translate(160 12)"><g fill="#FFFDF9" stroke="#CDBBA7" stroke-width=".7"><ellipse cy="-6" rx="2.8" ry="4.4"/><ellipse cy="6" rx="2.8" ry="4.4"/><ellipse cx="-6" rx="4.4" ry="2.8"/><ellipse cx="6" rx="4.4" ry="2.8"/><ellipse cx="-4.3" cy="-4.3" rx="2.6" ry="4" transform="rotate(-45 -4.3 -4.3)"/><ellipse cx="4.3" cy="4.3" rx="2.6" ry="4" transform="rotate(-45 4.3 4.3)"/><ellipse cx="4.3" cy="-4.3" rx="2.6" ry="4" transform="rotate(45 4.3 -4.3)"/><ellipse cx="-4.3" cy="4.3" rx="2.6" ry="4" transform="rotate(45 -4.3 4.3)"/></g><circle r="3" fill="#F7E09B" stroke="#E2BE5E" stroke-width=".7"/></g>
+            <g transform="translate(218 16)"><g fill="#FFFDF9" stroke="#CDBBA7" stroke-width=".7"><ellipse cy="-5" rx="2.4" ry="3.8"/><ellipse cy="5" rx="2.4" ry="3.8"/><ellipse cx="-5" rx="3.8" ry="2.4"/><ellipse cx="5" rx="3.8" ry="2.4"/></g><circle r="2.6" fill="#F7E09B"/></g>
+            <path d="M126 42c-3-6-2-12 3-15 2 6 1 11-3 15Z" fill="#9BB89E" fill-opacity=".8"/>
+            <path d="M194 42c3-6 2-12-3-15-2 6-1 11 3 15Z" fill="#9BB89E" fill-opacity=".8"/>
+            <circle cx="64" cy="40" r="1.8" fill="#BDDDF2"/>
+            <circle cx="258" cy="40" r="1.8" fill="#F2A7B5"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- ═══════════ Capítulo III ═══════════ -->
+      <section class="chapter column" id="cap-3" data-chapter="3" aria-labelledby="cap-3-t">
+        <div class="chapter__mark" aria-hidden="true">
+          <svg class="chapter__sprig"><use href="#i-sprig"/></svg>
+          <span class="chapter__numeral">III</span>
+          <svg class="chapter__sprig chapter__sprig--flip"><use href="#i-sprig"/></svg>
+        </div>
+        <h2 class="sr-only" id="cap-3-t">Capítulo 3</h2>
+
+        <p class="dropcap reveal" data-l>Y espero que este nuevo año tenga muchas cosas bonitas guardadas para ti.</p>
+        <p class="wishes reveal" data-l>
+          <span class="wish" data-l-line>Que aparezcan personas con las que puedas sentirte tú misma.</span>
+          <span class="wish" data-l-line>Que tengas motivos para sentirte orgullosa de ti.</span>
+          <span class="wish" data-l-line>Que algunos de esos sueños que guardas empiecen poquito a poquito a tomar forma.</span>
+        </p>
+      </section>
+
+      <div class="separator separator--dawn column" aria-hidden="true">
+        <svg class="separator__art" viewBox="0 0 320 70">
+          <path class="draw" pathLength="1" d="M18 58c30-10 58-12 86-6s54 8 82 0 62-12 116 2" fill="none" stroke="#86A589" stroke-width="1.5" stroke-linecap="round"/>
+          <path class="draw" pathLength="1" d="M136 52a24 24 0 0 1 48 0" fill="none" stroke="#E2BE5E" stroke-width="1.5" stroke-linecap="round"/>
+          <path class="draw" pathLength="1" d="M160 18v-8M138 26l-5-5M182 26l5-5M124 42h-7M196 42h7" fill="none" stroke="#E2BE5E" stroke-width="1.4" stroke-linecap="round"/>
+          <g class="bloom">
+            <path d="M138 52a22 22 0 0 1 44 0Z" fill="#F7E09B" fill-opacity=".75"/>
+            <path d="M226 22c3-3 6-3 8 0 2-3 5-3 8 0" fill="none" stroke="#736055" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M250 32c2-2 4-2 5.5 0 1.5-2 3.5-2 5.5 0" fill="none" stroke="#736055" stroke-width="1.1" stroke-linecap="round"/>
+            <path d="M60 30c8-4 16-4 22 0 6-3 13-2 16 2H58c0-1 1-2 2-2Z" fill="#BDDDF2" fill-opacity=".7"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- ═══════════ Capítulo IV · El amanecer vivo ═══════════ -->
+      <section class="chapter chapter--sky column" id="cap-4" data-chapter="4" data-sky-scene aria-labelledby="cap-4-t">
+        <div class="chapter__mark" aria-hidden="true">
+          <svg class="chapter__sprig"><use href="#i-sprig"/></svg>
+          <span class="chapter__numeral">IV</span>
+          <svg class="chapter__sprig chapter__sprig--flip"><use href="#i-sprig"/></svg>
+        </div>
+        <h2 class="sr-only" id="cap-4-t">Capítulo 4</h2>
+
+        <div class="moments" data-l>
+          <p class="moments__intro reveal" data-l-line>Y que entre todo eso también haya muchos momentos pequeños.</p>
+
+          <figure class="character character--left js-only" data-character="cinnamoroll" hidden>
+            <button class="character__btn" type="button" aria-label="Saludar a Cinnamoroll">
+              <span class="character__pop"><span class="character__float"><span class="character__art"></span></span></span>
+              <span class="character__shadow" aria-hidden="true"></span>
+            </button>
+          </figure>
+
+          <ul class="moments__list" aria-label="Momentos pequeños (cada uno suena al tocarlo)">
+            <li class="reveal">
+              <button class="moment" type="button" data-moment="0" style="--moment-tint: rgba(247, 224, 155, .55)">
+                <span class="moment__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <circle cx="24" cy="30" r="10.5" fill="#F7E09B"/>
+                    <path d="M4 34c7-3.4 13-4.6 20-4.6S37 30.6 44 34v8H4Z" fill="#9BB89E" fill-opacity=".8"/>
+                    <path d="M13.5 30a10.5 10.5 0 0 1 21 0" fill="none" stroke="#736055" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M5 34.4c7-3.4 13-4.6 19-4.6s12 1.2 19 4.6" fill="none" stroke="#736055" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M24 10v5M11.6 15.6l3.4 3.4M36.4 15.6 33 19M6.5 25.5h4.5M37 25.5h4.5" fill="none" stroke="#E2BE5E" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="moment__text" data-l-line>Algún amanecer especialmente bonito.</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="moment" type="button" data-moment="1" style="--moment-tint: rgba(242, 167, 181, .5)">
+                <span class="moment__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <path d="M19 34V13.5l16-4V29" fill="none" stroke="#736055" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M19 19l16-4" fill="none" stroke="#736055" stroke-width="1.6" stroke-linecap="round"/>
+                    <ellipse cx="14.6" cy="34.6" rx="5" ry="4" fill="#F2A7B5" stroke="#736055" stroke-width="1.5"/>
+                    <ellipse cx="30.6" cy="29.6" rx="5" ry="4" fill="#F2A7B5" stroke="#736055" stroke-width="1.5"/>
+                    <path d="M38.5 36c2.4-1.6 3.6-4 3.4-6.6M40.6 39.6c4-2.6 5.8-6.6 5.2-11" fill="none" stroke="#7FAFD1" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="moment__text" data-l-line>Una canción que termines escuchando una y otra vez.</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="moment" type="button" data-moment="2" style="--moment-tint: rgba(155, 184, 158, .5)">
+                <span class="moment__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <circle cx="36" cy="18" r="7" fill="#9BB89E" fill-opacity=".85"/>
+                    <path d="M36 25v12" stroke="#736055" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M8 24 20 13l12 11" fill="#F9CBB8" stroke="#736055" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+                    <path d="M11 22v15h18V22" fill="#FFFDF9" stroke="#736055" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M17 37v-7h6v7" fill="#F2A7B5" stroke="#736055" stroke-width="1.3" stroke-linejoin="round"/>
+                    <circle cx="20" cy="22.5" r="2.2" fill="#BDDDF2" stroke="#736055" stroke-width="1.1"/>
+                    <path d="M4 40c8-1.4 30-1.4 40 0" fill="none" stroke="#9BB89E" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="moment__text" data-l-line>Un lugar al que quieras volver.</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="moment" type="button" data-moment="3" style="--moment-tint: rgba(189, 221, 242, .6)">
+                <span class="moment__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <path d="M9 9h18a5 5 0 0 1 5 5v7a5 5 0 0 1-5 5H16l-6 5v-5H9a5 5 0 0 1-5-5v-7a5 5 0 0 1 5-5Z" fill="#BDDDF2" stroke="#736055" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M23 21h16a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-1v5l-6-5h-9a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5Z" fill="#F7E09B" stroke="#736055" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M12 16.5c2 2.6 7 2.6 9 0M27 29c2.2 2.8 7.8 2.8 10 0" fill="none" stroke="#736055" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="moment__text" data-l-line>Una conversación que te haga reír muchísimo.</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="moment" type="button" data-moment="4" style="--moment-tint: rgba(220, 211, 236, .7)">
+                <span class="moment__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48">
+                    <path d="M12 35h23a7 7 0 0 0 .6-14 9.5 9.5 0 0 0-18-2.6A8 8 0 0 0 12 35Z" fill="#FFFDF9" stroke="#736055" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M17 31c4 1.4 10 1.4 15 0" fill="none" stroke="#BDDDF2" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M38 6c.6 3.8 2.4 5.6 6.2 6.2-3.8.6-5.6 2.4-6.2 6.2-.6-3.8-2.4-5.6-6.2-6.2 3.8-.6 5.6-2.4 6.2-6.2Z" fill="#F7E09B" stroke="#E2BE5E" stroke-width=".8" stroke-linejoin="round"/>
+                    <circle cx="9" cy="12" r="1.8" fill="#F2A7B5"/>
+                  </svg>
+                </span>
+                <span class="moment__text" data-l-line>Un cielo que te haga detenerte unos segundos solamente para mirarlo.</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <p class="l-soft reveal" data-l>Creo que muchas veces son esas cosas las que terminamos guardando con más cariño.</p>
+      </section>
+
+      <div class="separator column" aria-hidden="true">
+        <svg class="separator__art" viewBox="0 0 320 70">
+          <path class="draw" pathLength="1" d="M30 40c22-14 44-14 66 0s44 14 66 0 44-14 66 0 44 14 62 4" fill="none" stroke="#86A589" stroke-width="1.5" stroke-linecap="round"/>
+          <g class="bloom">
+            <path d="M96 40c-2-7 0-13 5-16 1 7-1 12-5 16Z" fill="#9BB89E" fill-opacity=".8"/>
+            <path d="M228 40c2-7 0-13-5-16-1 7 1 12 5 16Z" fill="#9BB89E" fill-opacity=".8"/>
+            <path d="M154 38c-1-9 2-15 6-18l2 7 3-7c4 3 6 9 5 18-3 5-13 5-16 0Z" fill="#F9CBB8" stroke="#D99A82" stroke-width="1" stroke-linejoin="round"/>
+            <path d="M62 30c1 4 2.6 5.6 6.4 6.4-3.8.8-5.4 2.4-6.4 6.4-1-4-2.6-5.6-6.4-6.4 3.8-.8 5.4-2.4 6.4-6.4Z" fill="#F7E09B"/>
+            <path d="M262 28c1 4 2.6 5.6 6.4 6.4-3.8.8-5.4 2.4-6.4 6.4-1-4-2.6-5.6-6.4-6.4 3.8-.8 5.4-2.4 6.4-6.4Z" fill="#BDDDF2"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- ═══════════ Capítulo V ═══════════ -->
+      <section class="chapter column" id="cap-5" data-chapter="5" aria-labelledby="cap-5-t">
+        <div class="chapter__mark" aria-hidden="true">
+          <svg class="chapter__sprig"><use href="#i-sprig"/></svg>
+          <span class="chapter__numeral">V</span>
+          <svg class="chapter__sprig chapter__sprig--flip"><use href="#i-sprig"/></svg>
+        </div>
+        <h2 class="sr-only" id="cap-5-t">Capítulo 5</h2>
+
+        <p class="dropcap reveal" data-l>Me alegra haber podido conocerte y descubrir algunas de esas pequeñas cosas que te hacen ser July.</p>
+        <p class="reveal" data-l>Espero que este nuevo año puedas conocerte tú también un poquito más: descubrir qué te hace bien, qué quieres conservar, qué cosas nuevas quieres intentar y qué clase de vida quieres ir construyendo para ti.</p>
+        <p class="reveal" data-l>Hoy disfruta tu día. Come algo ricooo, ríete bastante, recibe todo el cariño que tengan para darte y guarda algún recuerdo bonito de este cumpleaños. <span class="emoji emoji--tulip">🌷</span></p>
+
+        <p class="quote-block reveal" data-l>
+          <span class="quote-block__lead" data-l-line>Y cuando vuelva a llegar el 1 de octubre, espero que puedas mirar hacia atrás y pensar:</span>
+          <span class="quote-block__quote" data-l-line>“Este año también aprendí un poquito más de mí.”</span>
+        </p>
+
+        <div class="closing">
+          <p class="closing__wish reveal" data-l>Feliz cumpleaños, July. <span class="emoji emoji--heart">🤍</span></p>
+          <p class="closing__sign" data-l>
+            <span class="closing__with reveal" data-l-line>Con mucho cariño,</span>
+            <span class="signature" id="signature" data-l-line>Robert</span>
+          </p>
+          <svg class="signature__flourish" viewBox="0 0 220 30" aria-hidden="true">
+            <path class="draw" pathLength="1" d="M10 18c30 6 70 8 110 2 26-4 44-10 60-6 10 3 14 8 28 6" fill="none" stroke="#736055" stroke-opacity=".55" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </section>
+    </article>
+
+    <!-- ═══════════ ACTO 6 · El jardín de tulipanes y la postal ═══════════ -->
+    <section class="garden js-only" id="jardin" aria-labelledby="jardin-t">
+      <div class="garden__intro column">
+        <svg class="garden__ornament" aria-hidden="true"><use href="#i-tulip"/></svg>
+        <h2 class="garden__title" id="jardin-t">Planta un tulipán para este nuevo año</h2>
+        <p class="garden__hint" id="garden-hint">Toca la pradera: con cada toque brota un tulipán nuevo.</p>
+      </div>
+
+      <div class="garden__stage column">
+        <figure class="character character--perch js-only" data-character="mymelody" hidden>
+          <button class="character__btn" type="button" aria-label="Saludar a My Melody">
+            <span class="character__pop"><span class="character__float"><span class="character__art"></span></span></span>
+            <span class="character__shadow" aria-hidden="true"></span>
+          </button>
+        </figure>
+        <div class="garden__frame">
+          <canvas class="garden__canvas" id="garden-canvas" tabindex="0" role="button"
+                  aria-label="Pradera con tulipanes. Toca o pulsa Enter para plantar un tulipán nuevo."
+                  aria-describedby="garden-hint"></canvas>
+        </div>
+      </div>
+
+      <p class="garden__count" id="garden-count" aria-live="polite"></p>
+
+      <div class="garden__actions column">
+        <button class="btn btn--paper" id="postcard-btn" type="button">
+          <svg aria-hidden="true"><use href="#i-postcard"/></svg>
+          <span>Guardar una postal de este día</span>
+        </button>
+        <button class="btn btn--quiet" id="back-to-envelope" type="button">
+          <svg aria-hidden="true"><use href="#i-envelope"/></svg>
+          <span>Volver al sobre</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Postal de recuerdo: vista previa para guardar (iOS / WhatsApp) -->
+  <div class="modal js-only" id="postcard-modal" role="dialog" aria-modal="true" aria-labelledby="postcard-title" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card" tabindex="-1">
+      <p class="modal__eyebrow eyebrow">Un recuerdo de hoy</p>
+      <h2 class="modal__title" id="postcard-title">Tu postal está lista</h2>
+      <div class="modal__preview">
+        <img id="postcard-img" alt="Postal en acuarela: un amanecer pastel con tus tulipanes, la fecha 1 de octubre y la frase “Este año también aprendí un poquito más de mí.”">
+      </div>
+      <p class="modal__tip" id="postcard-tip">Mantén presionada la imagen para guardarla en tu galería.</p>
+      <div class="modal__actions">
+        <a class="btn btn--paper" id="postcard-download" href="#" download="postal-july-1-de-octubre.png">Descargar</a>
+        <button class="btn btn--paper" id="postcard-share" type="button" hidden>Compartir o guardar</button>
+        <button class="btn btn--quiet" type="button" data-close>Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="sr-only" id="announcer" aria-live="polite"></p>
+</body>
+</html>
